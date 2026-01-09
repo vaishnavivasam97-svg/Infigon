@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Product Explorer Dashboard
 
-## Getting Started
+A simple and clean Product Explorer Dashboard built using Next.js, TypeScript, and Tailwind CSS.
+This project was created as part of a Front-End Developer assignment.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Fetches product data from a public API
+- Search products by name
+- Filter products by category
+- View detailed product information
+- Add and remove products from favorites
+- Favorites are stored using browser localStorage
+- Fully responsive design
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
 
-## Learn More
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- Fake Store API
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+product-explorer/
+- app/
+  - page.tsx
+  - products/[id]/page.tsx
+- components/
+  - ProductCard.tsx
+  - SearchBar.tsx
+  - CategoryFilter.tsx
+  - FavoriteButton.tsx
+- lib/
+  - api.ts
+- types/
+  - product.ts
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## How to Run the Project
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Install dependencies
+   npm install
+
+2. Start the development server
+   npm run dev
+
+3. Open the browser
+   http://localhost:3000
+
+---
+
+## How the Application Works
+
+- Products are loaded on the home page using an API call
+- Search and category filters update the UI instantly
+- Clicking a product opens a dynamic details page
+- Favorites are saved in localStorage and persist after refresh
+- UI is built using reusable components
+
+---
+
+## Future Improvements
+
+- Sorting by price
+- Pagination or infinite scroll
+- Dark/Light theme toggle
+- Improved accessibility
+
+---
+
+
+Assignment submitted for interview evaluation.
